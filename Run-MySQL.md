@@ -15,4 +15,4 @@ SHOW DATABASES;
 CREATE DATABASE database_name;
 USE database_name;
 SELECT * FROM database_name LIMIT 10;
-```shell
+```
