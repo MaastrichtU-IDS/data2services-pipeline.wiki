@@ -3,14 +3,13 @@
 docker run --name mysql-db -e MYSQL_ROOT_PASSWORD=pwd -d mysql
 ```
 
-## Access MySQL
+## Connect to MySQL
 
-Connect to MySQL
 ```shell
 docker exec -it mysql-db mysql -uroot -ppwd
 ```
 
-MySQL commands
+## MySQL commands
 ```shell
 SHOW DATABASES;
 CREATE DATABASE database_name;
