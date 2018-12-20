@@ -1,4 +1,4 @@
-## Run
+## Run MySQL database
 ```shell
 docker run --name mysql-db -e MYSQL_ROOT_PASSWORD=pwd -d mysql
 ```
