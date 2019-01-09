@@ -21,3 +21,6 @@ CREATE DATABASE database_name;
 USE database_name;
 SELECT * FROM database_name LIMIT 10;
 ```
+
+## JDBC URL
+`jdbc:mariadb://localhost:3306/DB?user=root&password=myPassword`
