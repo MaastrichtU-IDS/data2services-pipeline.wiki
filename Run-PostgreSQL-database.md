@@ -11,8 +11,7 @@ docker exec -it postgres psql -U postgres
 docker exec -it postgres psql -U postgres drugcentral < /data/drugcentral.dump.08262018.sql
 
 # Load SQL script with files in aeolus DB
-docker exec -i -v /data/ncats/aeolus:/data postgres \
-	psql -U postgres aeolus < /data/aeolus_load_tsv.sql
+docker exec -i postgres psql -U postgres my_db < /data/setup_db.sql
 ```
 
 ## PSQL commands
