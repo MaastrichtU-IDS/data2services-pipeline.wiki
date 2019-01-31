@@ -3,23 +3,25 @@
 docker run --rm --name mariadb -v /data:/data -e MYSQL_ROOT_PASSWORD=pwd -d mariadb
 ```
 
-## Load scripts
-```shell
-docker exec -i mariadb mysql -uroot -ppwd database_name < /data/load_data.sql
-```
-
 ## Connect to MySQL
 
 ```shell
 docker exec -it mariadb mysql -uroot -ppwd
 ```
 
-## MySQL commands
+### MySQL commands
 ```shell
 SHOW DATABASES;
 CREATE DATABASE database_name;
 USE database_name;
-SELECT * FROM database_name LIMIT 10;
+
+SHOW TABLES;
+SELECT * FROM table_name LIMIT 10;
+```
+
+### Load scripts
+```shell
+docker exec -i mariadb mysql -uroot -ppwd database_name < /data/load_data.sql
 ```
 
 ## JDBC URL
