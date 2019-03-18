@@ -24,13 +24,15 @@ mkdir /data/graphdb-import
 
 ## Drill and GraphDb for Development
 
-In a production environment it is considered that both Drill and GraphDb services are present. Other RDF stores should also work, but have not been tested yet.
+In a production environment it is considered that both **Apache Drill** and **GraphDB** services are present. Use `docker-compose` to start them. Other RDF stores should also work, but have not been tested yet.
+
 ```shell
 # Start
-startup.bat
+docker-compose up -d
 # Stop
-shutdown.bat
+docker-compose down
 ```
+
 Create "*test*" repository by accessing http://localhost:7200/repository
 
 ## Run
