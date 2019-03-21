@@ -25,6 +25,7 @@ mkdir /data/graphdb-import
 ## Drill and GraphDb for Development
 
 In a production environment it is considered that both **Apache Drill** and **GraphDB** services are present. Use `docker-compose` to start them. Other RDF stores should also work, but have not been tested yet.
+You might want to change the volumes to add the disk location required on Windows: `c:/data:/data:ro`
 
 ```shell
 # Start
