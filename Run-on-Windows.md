@@ -29,7 +29,7 @@ In a production environment it is considered that both **Apache Drill** and **Gr
 Be careful, you might want to change the volumes to add the disk location required on Windows: `c:/data:/data:ro`
 
 ```shell
-# Start
+# Start Apache Drill and GraphDB
 docker-compose up -d
 # Stop
 docker-compose down
@@ -37,9 +37,9 @@ docker-compose down
 
 Create "*test*" repository by accessing http://localhost:7200/repository
 
-## Run
+## Run with convenience scripts
 
-**Edit the bat files** to set your parameters. You can also manually [run the Docker commands](https://github.com/MaastrichtU-IDS/data2services-pipeline#using-docker-commands) for better control of the workflow.
+**Edit the bat files** to set your parameters. You can also manually [run the Docker commands](https://github.com/MaastrichtU-IDS/data2services-pipeline/#run-using-docker-commands) for better control of the workflow.
 
 ```shell
 # Run xml2rdf for XML files. Edit the script
