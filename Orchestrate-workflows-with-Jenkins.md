@@ -3,14 +3,15 @@ Execute data2services modules by deploying [Jenkins pipelines](https://jenkins.i
 ## Start Jenkins
 
 ```shell
-docker run -d --name jenkins-container \
-  -p 8080:8080 \
+docker run -it --name jenkins-container \
+  -p 3333:8080  \
   -v /data/jenkins:/data \
   -v /var/run/docker.sock:/var/run/docker.sock \
-  jenkinsci/blueocean 
+  deepakunni3/ncats-jenkins 
 ```
 * Access at [http://localhost:8080/blue/pipelines](http://localhost:8080/blue/pipelines)
 * Check `GitHub plugin` to install it
+* Jenkins Home directory in `/var/jenkins_home`
 
 ## Design a pipeline
 
