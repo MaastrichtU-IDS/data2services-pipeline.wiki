@@ -9,7 +9,7 @@ docker run -it --name jenkins-container \
   -v /var/run/docker.sock:/var/run/docker.sock \
   deepakunni3/ncats-jenkins 
 ```
-* Access at [http://localhost:8080/blue/pipelines](http://localhost:8080/blue/pipelines)
+* Access at [http://localhost:3333](http://localhost:3333)
 * Check `GitHub plugin` to install it
 * Jenkins Home directory in `/var/jenkins_home`
 
