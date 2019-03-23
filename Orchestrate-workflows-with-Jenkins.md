@@ -11,9 +11,9 @@ docker run -it --name jenkins-container \
 ```
 * Access at [http://localhost:8080](http://localhost:8080)
 
-## Design pipeline
+## Design a pipeline
 
-You can [find a simple pipeline](https://github.com/NCATS-Tangerine/ncats-kg-release-pipeline/tree/red-kg-validation) executing Docker containers to validate a knowledge graph.
+You can find a [simple pipeline](https://github.com/NCATS-Tangerine/ncats-kg-release-pipeline/tree/red-kg-validation) executing Docker containers to validate a knowledge graph.
 
 Here an example of a simple pipeline to build a Docker image and execute a SPARQL query using this image.
 
