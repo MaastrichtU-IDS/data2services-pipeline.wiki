@@ -3,7 +3,7 @@ Execute data2services modules by deploying [Jenkins pipelines](https://jenkins.i
 ## Start Jenkins
 
 ```shell
-docker run -it --name translator \
+docker run -it --name jenkins-container \
   -p 3333:8080  \
   -v /data/jenkins:/var/jenkins_home \
   -v /var/run/docker.sock:/var/run/docker.sock \
@@ -35,7 +35,7 @@ pipeline {
     }
     stage('Compute and insert statistics') {
       steps {
-        sh "docker run -t --rm --volumes-from jenkins-translator rdf4j-sparql-operations -rq '$WORKSPACE/data2services-insert/compute-statistics' -url '${params.SparqlRepositoryUri}' -un ${params.TriplestoreUsername} -pw ${params.TriplestorePassword} -var inputGraph:${params.GraphUri}"
+        sh "docker run -t --rm --volumes-from jenkins-container rdf4j-sparql-operations -rq '$WORKSPACE/data2services-insert/compute-statistics' -url '${params.SparqlRepositoryUri}' -un ${params.TriplestoreUsername} -pw ${params.TriplestorePassword} -var inputGraph:${params.GraphUri}"
       }
     }
   }
