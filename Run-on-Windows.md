@@ -29,13 +29,28 @@ In a production environment it is considered that both **Apache Drill** and **Gr
 Be careful, you might want to change the volumes to add the disk location required on Windows: `c:/data:/data:ro`
 
 ```shell
-# Start Apache Drill and GraphDB
+# Start Apache Drill
+docker run -dit --rm -p 8047:8047 -p 31010:31010 --name drill -v c:/data:/data:ro apache-drill
+# Start GraphDB
+docker run -d --rm --name graphdb -p 7200:7200 -v c:/data/graphdb:/opt/graphdb/home -v c:/data/graphdb-import:/root/graphdb-import graphdb
+```
+
+Try with `docker-compose`:
+```shell
+# Start Apache Drill and GraphDB. Make sure you fixed the shared volumes with c: or d:
 docker-compose up -d
 # Stop
 docker-compose down
 ```
 
 Create "*test*" repository by accessing http://localhost:7200/repository
+
+## Known issues
+
+### Shared drives
+You might need to allow drives to be share volumes (C: and D: for instance)
+
+Go to Docker menu > `Settings...` > `Shared Drives` > Check the drives you want to share (C: and D:) > `Apply`
 
 ## Run with convenience scripts
 
