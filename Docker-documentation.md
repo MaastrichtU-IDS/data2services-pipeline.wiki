@@ -86,7 +86,7 @@ docker run -it --rm -v /data:/data \
 
 ### Link
 
-Deprecated, Docker recommends to use `--network`. But the `--link` flag can be more convenient to use in simple case: e.g. when linking to a single service, you just need to provide the container name instead of setting up a whole network
+`--link` is deprecated, Docker recommends to use `--network`. But the `--link` flag can be more convenient to use in simple case: e.g. when linking to a single service, you just need to provide the container name instead of setting up a whole network.
 
 ##### Example of AutoR2RML connecting to Drill container using link
 ```shell
