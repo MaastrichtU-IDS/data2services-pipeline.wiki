@@ -1,10 +1,10 @@
-## Run 
+# Run 
 
 A Docker image can be run to create a container in 2 ways
 * `-it` Interactive: the process is attached to the terminal and you can stop it using ctrl+C
 * `-d` Detached: the process is detached and will continue if you exit the terminal.
 
-## Stop
+# Stop
 
 To get a Docker container ID and stop it:
 ```shell
@@ -18,12 +18,12 @@ You can use the `--rm` flag to automatically delete a container after its run. I
 docker run -it --rm my-container
 ```
 
-## Share volumes
+# Share volumes
 
 A lot of images will require input files, the best way to provide them is to share a volume from your system to the container. It can be done by using `-v` when `docker run`.
 
-Let's say I have a `/data/data2services/my-file.txt` on my system. And I want to provide it as a container input file:
-* The `-v` flag is separated by a `:`
+Let's say I have a `/data/data2services/my-file.txt` on my system, and I want to provide it as a container input file. 
+* I need to provide he `-v` flag with paths separated by a `:`
   * before the user provide the path of the shared volume on his system
   * after the user provide the path it will be accessible from in the Docker container
 ```shell
@@ -37,7 +37,7 @@ docker run -it -v /data/data2services:/data my-container \
 	--input-file "/data/my-file.txt"
 ```
 
-## Link and network
+# Link and network
 
 Containers can be linked using 2 ways: `--link` flag and `--network`.
 
