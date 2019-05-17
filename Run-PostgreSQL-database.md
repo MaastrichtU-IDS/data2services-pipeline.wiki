@@ -18,6 +18,8 @@ docker exec -i postgres psql -U postgres my_db < /data/setup_db.sql
 ```shell
 # List databases
 \l
+# Connect to database
+\c my_database
 # Create database
 CREATE DATABASE my_database;
 
