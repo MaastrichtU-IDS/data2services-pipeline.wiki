@@ -25,4 +25,4 @@ docker exec -i mariadb mysql -uroot -ppwd database_name < /data/load_data.sql
 ```
 
 ## JDBC URL
-`jdbc:mariadb://localhost:3306/DB?user=root&password=myPassword`
+`jdbc:mariadb://localhost:3306/DB?user=root&password=pwd`
