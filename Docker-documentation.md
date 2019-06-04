@@ -1,4 +1,11 @@
-# Run 
+# Known issues and fix
+
+If Docker can't access internet when building you might want to change the DNS (to use Google's one). E.g.: `wget: unable to resolve host address`
+
+* On Linux: `vim /etc/resolv.conf` > `nameserver 8.8.8.8`
+* On Windows: `Docker Settings > Network > DNS Server > Fixed: 8.8.8.8`
+
+# Run a container
 
 A Docker image can be run to create a container in 2 ways
 * `-it` Interactive: the process is attached to the terminal and you can stop it using ctrl+C
