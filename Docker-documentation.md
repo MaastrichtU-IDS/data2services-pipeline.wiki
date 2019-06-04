@@ -1,4 +1,6 @@
-# Known issues and fix
+# Install, known issues and fix
+
+https://docs.docker.com/install/
 
 If Docker can't access internet when building you might want to change the DNS (to use Google's one). E.g.: `wget: unable to resolve host address`
 
