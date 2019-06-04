@@ -1,11 +1,20 @@
 # Windows
 
-*Disclaimer:* the pipeline has not been test on Windows as extensively as on Linux, and Windows is not as stable so you might encounter some issues. Feel free to document them in [issues](https://github.com/MaastrichtU-IDS/data2services-pipeline/issues), especially if a you have found a solution.
+*Disclaimer:* the pipeline has not been tested on Windows as extensively as on Linux, and Windows is not as stable so you might encounter some issues. Feel free to document them in [issues](https://github.com/MaastrichtU-IDS/data2services-pipeline/issues), especially if a you have found a solution.
 
 All windows scripts are in the **`resources/windows_scripts` folder** and designed to be run from this directory.
 
 ```powershell
 cd resources/windows_scripts
+```
+
+## Clone
+
+```shell
+# WARNING: fix newline bugs on Windows
+git config --global core.autocrlf false
+
+git clone --recursive https://github.com/MaastrichtU-IDS/data2services-pipeline.git
 ```
 
 ## Build
