@@ -1,8 +1,8 @@
 Validate your RDF Knowledge Graph to make sure it complies with a defined data model/ontology.
 
-## PyShEx
+## [PyShEx](https://github.com/hsolbrig/PyShEx)
 
-Reference implementation: https://github.com/hsolbrig/PyShEx
+Reference implementation.
 
 ```shell
 pip3 install PyShEx
@@ -25,9 +25,7 @@ sudo apt install raptor2-utils
 rapper -i turtle 181107-biolink-drugbank-reified-associations.ttl
 ```
 
-## ShEx Java
-
-http://shexjava.lille.inria.fr/
+## [ShEx Java](http://shexjava.lille.inria.fr/)
 
 ```shell
 # Start the UI
