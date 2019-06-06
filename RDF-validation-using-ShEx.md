@@ -1,5 +1,3 @@
-# RDF validation with ShEx
-
 Validate your RDF Knowledge Graph to make sure it complies with a defined data model/ontology.
 
 ## PyShEx
