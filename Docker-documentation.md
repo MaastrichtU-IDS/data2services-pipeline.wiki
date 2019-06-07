@@ -1,6 +1,8 @@
 # Install, known issues and fix
 
-https://docs.docker.com/install/
+Install Docker [here](https://docs.docker.com/install/).
+
+For issues related to Docker on Windows, see the [Docker on Windows](https://github.com/MaastrichtU-IDS/data2services-pipeline/wiki/Run-on-Windows) page.
 
 If Docker can't access internet when building you might want to change the DNS (to use Google's one). E.g.: `wget: unable to resolve host address`
 
