@@ -10,10 +10,10 @@ cd resources/windows_scripts
 
 * Install [here](https://docs.docker.com/docker-for-windows/install/). You will need to create an account on Docker Hub for Windows.
 
-* Virtualization and Hyper-V must be [activated](https://docs.docker.com/docker-for-windows/troubleshoot/#virtualization).
-  * Docker will propose to install them automatically after the Docker installation if they are not installed.
-  * Docker Hyper-V is not available for Windows 10 Home edition (you will need Pro or Enterprise edition)
-  * You might need to access the BIOS to enable VT-x virtualization
+* Virtualization and Hyper-V must be **activated**.
+  * Docker will propose to install virtualization automatically after the Docker installation if they are not installed.
+  * Note that Docker Hyper-V is not available for Windows 10 Home edition (you will need Pro or Enterprise edition)
+  * If you still have issues with activating virtualization, check [here](https://docs.docker.com/docker-for-windows/troubleshoot/#virtualization).
 
 * Share drive in Docker > `Settings` > `Shared Drives` > Share Drive C (or the on available, you will need to work in this drive, Docker will only be able to access data in Shared Drives)
 
