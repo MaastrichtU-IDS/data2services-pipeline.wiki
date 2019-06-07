@@ -15,7 +15,7 @@ cd resources/windows_scripts
   * Note that Docker Hyper-V is not available for Windows 10 Home edition (you will need Pro or Enterprise edition)
   * If you still have issues with activating virtualization, check [here](https://docs.docker.com/docker-for-windows/troubleshoot/#virtualization).
 
-* Share drive in Docker > `Settings` > `Shared Drives` > Share Drive C (or the on available, you will need to work in this drive, Docker will only be able to access data in Shared Drives)
+* Share drive in Docker > `Settings` > `Shared Drives` > Share Drive C (or the on available, **you will need to work in this drive**, Docker will only be able to access data in Shared Drives)
 
 * Firewall detected issue:
 
