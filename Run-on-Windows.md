@@ -6,6 +6,13 @@ All windows scripts are in the **`resources/windows_scripts` folder** and design
 cd resources/windows_scripts
 ```
 
+### Docker config
+
+* Share drive in Docker > `Settings` > `Shared Drives` > Share Drive C (or the on available, you will need to work in this drive, Docker will only be able to access data in Shared Drives)
+
+* Firewall detected issue:
+
+
 ## Clone
 
 Open the `Git Bash` application to download the directory with git. And execute the following commands to download the code required to run the pipeline:
@@ -19,7 +26,10 @@ git clone --recursive https://github.com/MaastrichtU-IDS/data2services-pipeline.
 
 ## Build
 
-* You **need to download** [Apache Drill installation bundle](https://drill.apache.org/download/) and [GraphDB standalone zip](https://www.ontotext.com/products/graphdb/) (register to get an email with download URL).
+* You **need to download** [Apache Drill installation bundle](https://drill.apache.org/download/) and [GraphDB standalone zip](https://www.ontotext.com/products/graphdb/)
+  * Register to get an email with download URL: request the `Free version`
+  * Download the **standalone zip**
+* Put Apache Drill and GraphDB in their own folder in `data2services-pipeline`
 
 * Build the images
 
