@@ -37,7 +37,7 @@ git clone --recursive https://github.com/MaastrichtU-IDS/data2services-pipeline.
 
 * You **need to download** [Apache Drill installation bundle](https://drill.apache.org/download/) and [GraphDB standalone zip](https://www.ontotext.com/products/graphdb/)
   * Register to get an email with download URL: request the `Free version`
-  * Download the **standalone zip**
+  * `Download as standalone server`: a zip file
 * Put Apache Drill and GraphDB in their own folder in `data2services-pipeline`
 
 * Build the images
