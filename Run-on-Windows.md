@@ -27,7 +27,8 @@ cd resources/windows_scripts
 Open the `Git Bash` application to download the directory with git. And execute the following commands to download the code required to run the pipeline:
 
 ```shell
-# IMPORTANT: fix a bug on Windows
+# IMPORTANT: fix a bug on Windows. Newline causing Apache Drill execution to fail:
+# Standard_init_linux.go:175 exec user process caused no such file
 git config --global core.autocrlf false
 
 git clone --recursive https://github.com/MaastrichtU-IDS/data2services-pipeline.git
