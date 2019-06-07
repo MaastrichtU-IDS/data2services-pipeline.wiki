@@ -7,6 +7,12 @@ If Docker can't access internet when building you might want to change the DNS (
 * On Linux: `vim /etc/resolv.conf` > `nameserver 8.8.8.8`
 * On Windows: `Docker Settings > Network > DNS Server > Fixed: 8.8.8.8`
 
+## Installing Docker on Windows
+
+* Virtualization and Hyper-V must be [activated](https://docs.docker.com/docker-for-windows/troubleshoot/#virtualization).
+  * Docker Hyper-V is not available for Windows 10 Home edition (you will need Pro or Enterprise edition)
+  * You might need to access the BIOS to enable VT-x virtualization
+
 # Run a container
 
 A Docker image can be run to create a container in 2 ways
