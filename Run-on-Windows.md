@@ -17,7 +17,7 @@ cd resources/windows_scripts
 
 * Share drive in Docker > `Settings` > `Shared Drives` > Share Drive C (or the on available, **you will need to work in this drive**, Docker will only be able to access data in Shared Drives)
 
-* Firewall detected issue:
+* Firewall detected issue: common, see with your it or desactivate your firewall
 
 * If Docker can't access internet when building you might want to change the DNS (to use Google's one). E.g.: `wget: unable to resolve host address`: `Docker Settings > Network > DNS Server > Fixed: 8.8.8.8`
 
@@ -44,7 +44,7 @@ git clone --recursive https://github.com/MaastrichtU-IDS/data2services-pipeline.
 
 ```shell
 cd resources/windows_scripts
-build.bat
+./build.bat
 
 # Create graphdb and graphdb-import directories in /data
 mkdir /data/graphdb
