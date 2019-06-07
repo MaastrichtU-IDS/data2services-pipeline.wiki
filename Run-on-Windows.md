@@ -6,11 +6,17 @@ All windows scripts are in the **`resources/windows_scripts` folder** and design
 cd resources/windows_scripts
 ```
 
-### Docker config
+### Install and fix Docker
+
+* Virtualization and Hyper-V must be [activated](https://docs.docker.com/docker-for-windows/troubleshoot/#virtualization).
+  * Docker Hyper-V is not available for Windows 10 Home edition (you will need Pro or Enterprise edition)
+  * You might need to access the BIOS to enable VT-x virtualization
 
 * Share drive in Docker > `Settings` > `Shared Drives` > Share Drive C (or the on available, you will need to work in this drive, Docker will only be able to access data in Shared Drives)
 
 * Firewall detected issue:
+
+* If Docker can't access internet when building you might want to change the DNS (to use Google's one). E.g.: `wget: unable to resolve host address`: `Docker Settings > Network > DNS Server > Fixed: 8.8.8.8`
 
 
 ## Clone
