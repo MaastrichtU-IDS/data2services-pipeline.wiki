@@ -1,5 +1,7 @@
 *Disclaimer:* the pipeline has not been tested on Windows as extensively as on Linux, and Windows is not as stable so you might encounter some issues. Feel free to document them in [issues](https://github.com/MaastrichtU-IDS/data2services-pipeline/issues), especially if a you have found a solution.
 
+We recommend to use `Git Bash` to clone the repository, and the Windows `PowerShell` terminal (which is more user-friendly than the basic terminal).
+
 All windows scripts are in the `resources/windows_scripts` folder and designed to be run from this directory.
 
 ```powershell
@@ -66,3 +68,11 @@ docker run -d --rm --name graphdb -p 7200:7200 -v c:/data/graphdb:/opt/graphdb/h
 ```
 
 Create "*test*" repository by accessing http://localhost:7200/repository
+
+## Run using Docker command
+
+Check the `Run using Docker commands` part of the [main documentation](https://maastrichtu-ids.github.io/data2services-pipeline/) to run the different parts of the pipeline.
+
+Be careful **you will need to edit the folder paths** to point to the path you are using (`c:/data` by default).
+
+And make the command one line (remove newlines and `\` as the PowerShell doesn't handle them).
