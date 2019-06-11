@@ -52,9 +52,9 @@ mkdir /data/graphdb
 mkdir /data/graphdb-import
 ```
 
-## Drill and GraphDb for Development
+## Run Drill and GraphDB services
 
-In a production environment it is considered that both **Apache Drill** and **GraphDB** services are present. Use `docker-compose` to start them. Other RDF stores should also work, but have not been tested yet.
+In a production environment it is considered that both **Apache Drill** and **GraphDB** services are present. Use `docker` to start them. Other RDF stores should also work, but have not been tested yet.
 
 Be careful, you might want to change the volumes to add the disk location required on Windows: `c:/data:/data:ro`
 
@@ -63,14 +63,6 @@ Be careful, you might want to change the volumes to add the disk location requir
 docker run -dit --rm -p 8047:8047 -p 31010:31010 --name drill -v c:/data:/data:ro apache-drill
 # Start GraphDB
 docker run -d --rm --name graphdb -p 7200:7200 -v c:/data/graphdb:/opt/graphdb/home -v c:/data/graphdb-import:/root/graphdb-import graphdb
-```
-
-Try with `docker-compose`:
-```shell
-# Start Apache Drill and GraphDB. Make sure you fixed the shared volumes with c: or d:
-docker-compose up -d
-# Stop
-docker-compose down
 ```
 
 Create "*test*" repository by accessing http://localhost:7200/repository
