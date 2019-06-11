@@ -74,22 +74,3 @@ docker-compose down
 ```
 
 Create "*test*" repository by accessing http://localhost:7200/repository
-
-## Known issues
-
-### Shared drives
-You might need to allow drives to be share volumes (C: and D: for instance)
-
-Go to Docker menu > `Settings...` > `Shared Drives` > Check the drives you want to share (C: and D:) > `Apply`
-
-## Run with convenience scripts
-
-**Edit the bat files** to set your parameters. You can also manually [run the Docker commands](https://github.com/MaastrichtU-IDS/data2services-pipeline/#run-using-docker-commands) for better control of the workflow.
-
-```shell
-# Run xml2rdf for XML files. Edit the script
-run-xml.bat
-
-# Run AutoR2RML for Tabular files and RDB. Edit the script
-run-r2rml.bat
-```
