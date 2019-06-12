@@ -13,3 +13,11 @@ sudo apt install cwltool
 * [Environment variable](https://www.commonwl.org/user_guide/12-env/index.html)
 * [Writing workflows](https://www.commonwl.org/user_guide/21-1st-workflow/index.html)
 * [Nested workflows](https://www.commonwl.org/user_guide/22-nested-workflows/index.html)
+
+## [Dockstore](https://dockstore.org/)
+
+Developed by the [Cancer Genome Collaboratory](https://www.cancercollaboratory.org/), it is an open platform used by the [GA4GH](https://genomicsandhealth.org/) for sharing Docker-based tools described with the [Common Workflow Language (CWL)](http://www.commonwl.org/), the [Workflow Description Language (WDL)](https://software.broadinstitute.org/wdl/), or [Nextflow (NFL)](https://www.nextflow.io/)
+
+* [Install Dockstore CLI](https://dockstore.org/quick-start)
+* [Dockstore CWL documentation](https://docs.dockstore.org/docs/prereqs/getting-started-with-cwl/)
+* [Example of Dockstore Workflow](https://dockstore.org/workflows/github.com/acoffman/dockstore-test:master?tab=info) with 2 docker container chained with output/input
