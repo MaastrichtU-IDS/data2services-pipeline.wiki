@@ -13,6 +13,7 @@ sudo apt install cwltool
 * [Environment variable](https://www.commonwl.org/user_guide/12-env/index.html)
 * [Writing workflows](https://www.commonwl.org/user_guide/21-1st-workflow/index.html)
 * [Nested workflows](https://www.commonwl.org/user_guide/22-nested-workflows/index.html)
+* [Metadata and ontology in CWL](https://www.commonwl.org/user_guide/17-metadata/)
 
 ## [Dockstore](https://dockstore.org/)
 
