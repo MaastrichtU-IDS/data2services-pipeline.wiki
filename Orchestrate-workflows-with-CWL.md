@@ -11,3 +11,4 @@ sudo apt install cwltool
 * [Run in Docker](https://www.commonwl.org/user_guide/07-containers/)
 * [Docker additional param for Java](https://www.commonwl.org/user_guide/08-arguments/index.html)
 * [Environment variable](https://www.commonwl.org/user_guide/12-env/index.html)
+* [Writing workflows](https://www.commonwl.org/user_guide/21-1st-workflow/index.html)
