@@ -1,6 +1,6 @@
 The [Common Workflow Language](https://www.commonwl.org/) can be used to define workflows of Docker containers from the Data2Services ecosystem.
 
-At the moment we will use the [cwltool](https://github.com/common-workflow-language/cwltool) reference implementation on Ubuntu. Feel free to use your favorite implementation.
+At the moment we will use the [cwltool](https://github.com/common-workflow-language/cwltool) reference implementation on Ubuntu. Feel free to use your favorite implementation of CWL.
 
 ```shell
 sudo apt install cwltool
