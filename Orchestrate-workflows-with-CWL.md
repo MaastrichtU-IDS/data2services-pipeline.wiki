@@ -6,7 +6,7 @@ At the moment we will use the [cwltool](https://github.com/common-workflow-langu
 sudo apt install cwltool
 ```
 
-## [cwl-runner](https://www.commonwl.org/user_guide/) documentation:
+## [cwl-runner](https://www.commonwl.org/user_guide/) documentation
 
 * [Run in Docker](https://www.commonwl.org/user_guide/07-containers/)
 * [Docker additional param for Java](https://www.commonwl.org/user_guide/08-arguments/index.html)
