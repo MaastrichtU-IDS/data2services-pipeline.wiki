@@ -22,3 +22,8 @@ Developed by the [Cancer Genome Collaboratory](https://www.cancercollaboratory.o
 * [Dockstore CWL documentation](https://docs.dockstore.org/docs/prereqs/getting-started-with-cwl/)
 * [Example of Dockstore Workflow](https://dockstore.org/workflows/github.com/acoffman/dockstore-test:master?tab=info) with 2 docker container chained with output/input
 * [Install Dockstore CLI](https://dockstore.org/quick-start)
+* [Extended metadata for Dockstore](https://docs.dockstore.org/docs/publisher-tutorials/best-practices/#extended-metadata)
+
+## [Rabix Composer](https://rabix.io/)
+
+Graphical UI to build CWL Workflows. See on [GitHub](https://github.com/rabix/composer)
