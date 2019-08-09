@@ -8,6 +8,11 @@ cd openshift-origin-client*/
 sudo mv oc kubectl /usr/local/bin/
 ```
 
+## Login
+
+## Run
+
+## Additional notes
 
 Allow use of Insecure Docker registry.
 ```shell
