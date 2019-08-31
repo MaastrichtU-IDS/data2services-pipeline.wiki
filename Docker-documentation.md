@@ -105,6 +105,32 @@ docker run -it --rm -v /data:/data \
 
 `--link` is deprecated, Docker recommends to use `--network`. But the `--link` flag can be more convenient to use in simple case: e.g. when linking to a single service, you just need to provide the container name instead of setting up a whole network.
 
+##### How to use link
+
+Let's say you have a frontend application that needs to query a backend application.
+
+* Run the backend
+```shell
+docker run -it --rm --name backend -p 8080:8080 backend-image
+```
+
+* To access it as http://localhost:8080 in the frontend
+```shell
+docker run -it --rm --name frontend --link backend:localhost frontend-image
+```
+
+
+* To access it as http://backend:8080 in the frontend
+```shell
+docker run -it --rm --name frontend --link backend:backend frontend-image
+```
+
+* You can link to multiple backend in a frontend
+```shell
+docker run -it --rm --name frontend --link backend-sql:backend-sql --link backend-redis:backend-redis frontend-image
+```
+
+
 ##### Example of AutoR2RML connecting to Drill container using link
 ```shell
 # Run Apache Drill service
