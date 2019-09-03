@@ -1,6 +1,6 @@
-*Disclaimer:* the pipeline has not been tested on Windows as extensively as on Linux, and Windows is not as stable so you might encounter some issues. Feel free to document them in [issues](https://github.com/MaastrichtU-IDS/data2services-pipeline/issues), especially if a you have found a solution.
+*Disclaimer:* the pipeline has not been tested on Windows as extensively as on Linux, and Windows is not as stable, so you might encounter some issues. Please quickly report them in [issues](https://github.com/MaastrichtU-IDS/data2services-pipeline/issues), especially if a you have found a solution.
 
-We recommend to use `Git Bash` to clone the repository, and the Windows `PowerShell` terminal (which is more user-friendly than the basic terminal).
+We recommend to use `Git Bash` to clone the repository, and the Windows `PowerShell` terminal (which is easier to use than the basic terminal).
 
 All windows scripts are in the `resources/windows_scripts` folder and designed to be run from this directory.
 
@@ -19,9 +19,9 @@ cd resources/windows_scripts
 
 * Share drive in Docker > `Settings` > `Shared Drives` > Share Drive C (or the on available, **you will need to work in this drive**, Docker will only be able to access data in Shared Drives)
 
-* Firewall detected issue: common, see with your IT department or desactivate your firewall
+* Firewall detected issue: common, see with your IT department or deactivate your firewall
 
-* If Docker can't access internet when building you might want to change the DNS (to use Google's one). E.g.: `wget: unable to resolve host address`: `Docker Settings > Network > DNS Server > Fixed: 8.8.8.8`
+* If Docker can't access internet when building you might want to change the DNS (to use Google's one). E.g.: `wget: unable to resolve host address`: go to `Docker Settings > Network > DNS Server > Fixed: 8.8.8.8`
 
 
 ## Clone
